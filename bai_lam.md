@@ -1,8 +1,8 @@
 # Bài làm DevOps – ShopLite
 
-Họ tên: (điền họ tên của bạn)
-Mã sinh viên: (điền mã sinh viên)
-Lớp: (điền lớp)
+Họ tên: Võ Nguyễn Quốc Đạt
+Mã sinh viên: N24DTCN105
+Lớp: HCM_KS24_CNTT1
 Repository: https://github.com/VONGUYENQUOCDAT/HCM-KS24-CNTT1_DevOps_DanhGiaNangLuc
 
 ## Pha 1 (không dùng AI) – tự đánh dấu phần đã push trước mốc 1
