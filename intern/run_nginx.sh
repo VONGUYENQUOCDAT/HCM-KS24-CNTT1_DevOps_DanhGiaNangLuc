@@ -9,5 +9,5 @@ docker run -d \
   --name nginx-tinh \
   --restart always \
   -p 8083:80 \
-  -v $(pwd)/intern/site:/usr/share/nginx/html:ro \
+  -v "$(pwd)/intern/site:/usr/share/nginx/html:ro" \
   nginx:1.26-alpine

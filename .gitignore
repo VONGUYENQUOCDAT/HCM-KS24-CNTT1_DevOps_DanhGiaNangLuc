@@ -1,6 +1,7 @@
 # Gradle, IDE
 app/.gradle/
 app/build/
+app/bin/
 .gradle/
 build/
 .idea/
@@ -8,7 +9,7 @@ build/
 .vscode/
 .DS_Store
 *.log
-secret.properties
+secrets.properties
 .env
 .env.*
 !.env.example
